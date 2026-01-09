@@ -222,7 +222,7 @@ http://localhost:5173
 
 ### Connect
 Feel free to explore the repo and connect with me on [LinkedIn](https://www.linkedin.com/in/diya-menghani/) if you have any feedback, suggestions, or would like to collaborate!
-If you have any feedback, ideas, or would like to collaborate!
 
 #### Tags
 #Authentication #JWT #React #NodeJS #Express #MongoDB #full-stack #protected-routes #portfolio-project
+
